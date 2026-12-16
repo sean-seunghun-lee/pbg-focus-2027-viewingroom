@@ -1,11 +1,17 @@
 (async function () {
   const app = document.getElementById('app');
-  const data = await (await fetch('data.json?v=20261216a')).json();
+  const data = await (await fetch('data.json?v=20261216b')).json();
   const X = data.exhibition;
   const artistBy = Object.fromEntries(data.artists.map(a => [a.slug, a]));
   const workBy = Object.fromEntries(data.works.map(w => [w.id, w]));
   const INQUIRY = 'shlee@printbakery.com';
   const FACTSHEET = 'https://pbg-focus-2027-factsheet.vercel.app';
+  const SMS = '+821050138072', SMS_LABEL = '+82 10-5013-8072';
+  // sms: link — iOS joins the body with '&', Android with '?'
+  const sms = text => `sms:${SMS}${/iP(hone|ad|od)/.test(navigator.userAgent) ? '&' : '?'}body=${encodeURIComponent(text)}`;
+  const period = `${X.dates}${X.closed ? ` (${X.closed})` : ''}`;
+  const contact = document.getElementById('contact');
+  if (contact) contact.innerHTML = `문의 <a href="mailto:${INQUIRY}">${INQUIRY}</a> · 문자(SMS) <a href="${sms('[Focus 2027] 문의')}">${SMS_LABEL}</a>`;
   // prices are shown (KRW, as in the factsheet); set to false to hide them everywhere
   const SHOW_PRICES = true;
 
@@ -45,7 +51,7 @@
         <div>
           <div class="kicker">PBG Online Viewing Room</div>
           <h1>${esc(X.title)}</h1>
-          <div class="when">${esc(X.dates)} · ${esc(X.venue)}</div>
+          <div class="when">${esc(period)} · ${esc(X.venue)}</div>
           <div class="when" style="color:var(--muted)">${data.artists.map(a => esc(a.name)).join(' · ')}</div>
           <div class="txt">${paras(X.text)}</div>
           <div class="actions"><a class="btn" href="#/works">작품 보기</a><a class="btn ghost" href="#/artists">작가 소개</a></div>
@@ -112,7 +118,8 @@
           <dl>${rows}</dl>
           ${SHOW_PRICES && w.price ? `<div class="price"><div class="krw">KRW ${esc(w.price)}</div></div>` : ''}
           <div class="actions">
-            <a class="btn" href="mailto:${INQUIRY}?subject=${subject}&body=${body}">메일로 문의하기</a>
+            <a class="btn" href="mailto:${INQUIRY}?subject=${subject}&body=${body}">이메일 문의</a>
+            <a class="btn ghost" href="${sms(`[Focus 2027] 작품 문의: ${a.name}, ${w.title} (${w.year})${SHOW_PRICES && w.price ? `, KRW ${w.price}` : ''}`)}">문자(SMS) 문의</a>
             <a class="btn ghost" href="#/artist/${a.slug}">작가 소개</a>
           </div>
         </div>
@@ -128,9 +135,10 @@
 
   function viewInfo() {
     app.innerHTML = `<div class="fairbox"><h2>${esc(X.title)}</h2>
-        <p>${esc(X.dates)} · ${esc(X.venue)}<br>${esc(X.address)} · ${esc(X.hours)}</p>
+        <p>${esc(period)} · ${esc(X.venue)}<br>${esc(X.address)} · ${esc(X.hours)}</p>
         <div class="actions"><a class="btn" href="${FACTSHEET}" target="_blank" rel="noopener">팩트시트 보기 (PDF)</a>
-          <a class="btn ghost" href="mailto:${INQUIRY}?subject=${encodeURIComponent('[Focus 2027] 문의')}">문의 ${INQUIRY}</a></div></div>
+          <a class="btn ghost" href="mailto:${INQUIRY}?subject=${encodeURIComponent('[Focus 2027] 문의')}">이메일 ${INQUIRY}</a>
+          <a class="btn ghost" href="${sms('[Focus 2027] 문의')}">문자(SMS) ${SMS_LABEL}</a></div></div>
       <div class="sec-h"><h2>Gallery Information</h2></div>
       <div class="locs">${data.gallery.map(g => `<div><h3>${esc(g.name)}</h3><p>${g.lines.map(l =>
         /@/.test(l) && !/\s/.test(l) ? `<a href="mailto:${esc(l)}">${esc(l)}</a>` : esc(l)).join('<br>')}</p></div>`).join('')}</div>`;
