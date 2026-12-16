@@ -1,0 +1,992 @@
+{
+ "exhibition": {
+  "title": "Focus 2027: Painting Elsewhere",
+  "dates": "2026.12.22 – 2027.01.13",
+  "venue": "PBG 도산",
+  "address": "서울특별시 강남구 언주로 864, 지하 1층",
+  "hours": "화–일 11:00–19:00",
+  "text": [
+   "Focus 2027: Painting Elsewhere는 PBG가 다가오는 2027년을 내다보며 주목하는 작가 다섯 명을 소개하는 그룹전이다. 부제 ‘Painting Elsewhere’는 두 겹으로 읽힌다. 익숙한 자리를 벗어난 ‘다른 곳의 그림’이자, 곧 다가올 미지의 시간, 2027년의 풍경을 먼저 그려 보는 ‘다른 곳을 그린 그림’이다.",
+   "주유진은 아이슬란드, 파리, 도쿄, 뉴욕을 거치며 마주한 풍경을 원·직선·호로 단순화하고, 돌가루 같은 건식 재료로 화면에 질감을 더한다. 이종환은 나무 패널을 새기고 물들이며 석고와 진자로 프레임 바깥을 끌어들이고, 이승희는 반려견과의 유대에서 출발한 인간과 동물의 얽힘을 회화, 조각, 설치로 엮어 비선형적 장면을 구성한다. 김혜리는 서로 다른 표면이 만나 하나의 이미지를 이루는 판화의 원리를 회화와 영상으로 넓혀 관계의 은유로 삼고, 김서현은 거칠게 주름진 캔버스 자체를 그림의 몸으로 드러낸다.",
+   "그렇게 다다른 화면에는 지금 여기가 아닌 장소들이 펼쳐진다. 주유진의 기억 속 수평선, 이종환의 지구의 척추와 숲의 폐, 인간과 동물이 뒤엉킨 이승희의 형광빛 세계, 신화와 여성 도상이 뒤섞인 김혜리의 정원, 하얀 동물이 머무는 김서현의 보이지 않는 세계. 이 ‘다른 곳’은 현실을 벗어난 도피처가 아니라, 우리가 마주한 불완전한 미래를 향한 작가들의 시선이자 판타지다. 다섯 개의 다른 곳은 하나의 초점 아래 모여, 한국 동시대 미술의 다음 장면을 예측해본다."
+  ]
+ },
+ "cover": {
+  "src": "img/cover.jpg",
+  "w": 1600,
+  "h": 2000
+ },
+ "gallery": [
+  {
+   "name": "PBG 도산",
+   "lines": [
+    "서울특별시 강남구 언주로 864, 지하 1층",
+    "화–일 11:00–19:00",
+    "pbg@printbakery.com"
+   ]
+  },
+  {
+   "name": "PBG 더현대 서울",
+   "lines": [
+    "서울특별시 영등포구 여의대로 108, 2층",
+    "월–목 10:30–20:00",
+    "금–일 10:30–20:30"
+   ]
+  },
+  {
+   "name": "PBG 마레",
+   "lines": [
+    "5 Rue du Grenier-Saint-Lazare",
+    "75003 Paris, France",
+    "화–토 11:00–19:00"
+   ]
+  }
+ ],
+ "artists": [
+  {
+   "slug": "yujin-ju",
+   "name": "주유진",
+   "nameEn": "Yujin Ju",
+   "born": "1989",
+   "instagram": "juyujin_",
+   "youtube": "https://www.youtube.com/shorts/z0-bPlxgjsk",
+   "intro": "주유진은 일상에서 겪은 사건과 장면을 서정적인 회화로 옮긴다. 눈앞의 대상을 그대로 그리기보다 기억에 남은 이미지와 그때의 감정을 앞에 두기에, 그의 화면은 기억을 다시 그린 그림이면서 내면의 공간을 추상으로 풀어낸 그림이기도 하다.\n2013년 홍익대학교 판화과를 졸업한 뒤 \"어디에도 내가 있을 곳이 없다\"는 생각으로 해외 활동을 시작했고, 2016년 아이슬란드 NES 아티스트 레지던시를 거쳐 파리, 베를린, 도쿄, 뉴욕 등에서 활동하다 2020년 귀국했다. 여러 나라에서 만난 사람과 풍경, 낯선 장소에서 느낀 고독이 작업의 바탕이 되며, 작가는 이를 통해 장소와 정체성, 그 속에 있는 존재의 의미를 묻는다.\n화면에는 바다와 수평선, 산등성이, 일출과 일몰, 사람의 뒷모습이 자주 등장하고, 이 소재들은 원·직선·호 같은 기하학적 형태로 단순하게 정리된다. 화면의 정서는 색의 온도와 농도로 조절하고, 돌가루 같은 건식 재료로 표면에 질감을 더한다. 작가는 \"글이나 말 대신 회화의 방식으로 낯선 타인과 더 가까이 대화하고 싶다\"고 말한다.",
+   "portrait": {
+    "src": "img/yujin-ju-portrait.jpg",
+    "w": 647,
+    "h": 727
+   },
+   "cv": [
+    {
+     "heading": "학력",
+     "lines": [
+      "2013  홍익대학교 판화과 졸업, 서울"
+     ]
+    },
+    {
+     "heading": "개인전",
+     "lines": [
+      "2026  《All Things with Wings Cast Shadows》, Lee Art Gallery, 서울",
+      "2025  《What Fades Returns as a Dream》, Tae Gallery, 런던, 영국",
+      "2024  《I Shall Fall Like a Butterfly and Be Shaped》, objecthood, 부산",
+      "2023  《I Dance My Part in Paradise》, Galerie ERD, 부산",
+      "2022  《I Dance My Part in Paradise》, Galerie ERD, 서울",
+      "2022  《We Are Going to Paradise Today》, Humorgarmgot, 서울",
+      "2021  《Fairer Through Fading》, Punto Blu, 서울",
+      "2019  《What Do You See When You Close Your Eyes》, Brooklyn Schoolhouse Art Collective, 뉴욕, 미국"
+     ]
+    },
+    {
+     "heading": "단체전",
+     "lines": [
+      "2026  《Still Becoming》, Gallery Playground, 부산",
+      "2026  《Floating Eternity》, Gallery Kabinett, 서울",
+      "2025  《MOONS》, Black Cat Daydream, 교토, 일본",
+      "2024  《Simpoiesis》, Gallery Kabinett, 서울",
+      "2023  《Sarang: Conversation on Love》, Welcome Collective, 뉴욕, 미국",
+      "2023  《Blue Painting》, CDA Gallery, 서울",
+      "2021  《Re-Brand New》, Eugene Gallery, 서울",
+      "2017  《Tokyo Roof / Light》, Ilon Gallery, 뉴욕, 미국"
+     ]
+    },
+    {
+     "heading": "레지던시",
+     "lines": [
+      "2025  Black Cat Daydream Artist Residency, 교토, 일본",
+      "2024  Black Cat Daydream, 교토, 일본",
+      "2019  Brooklyn Schoolhouse Art Collective, 뉴욕, 미국",
+      "2016  NES Artist Residency, 스카가스트론드, 아이슬란드"
+     ]
+    }
+   ],
+   "works": [
+    "yujin-ju-1",
+    "yujin-ju-2",
+    "yujin-ju-3",
+    "yujin-ju-4",
+    "yujin-ju-5",
+    "yujin-ju-6"
+   ]
+  },
+  {
+   "slug": "jonghwan-lee",
+   "name": "이종환",
+   "nameEn": "Jonghwan Lee",
+   "born": "1994",
+   "instagram": "eddi______e",
+   "youtube": "https://www.youtube.com/shorts/FA93bb_Xato?feature=share",
+   "intro": "이종환은 회화가 형성하고 점유하는 세계의 모습과 조건을 실험하며, 그 세계 속에서 회화가 살아가는 삶을 뒤따른다. 캔버스 대신 나무로 지지체를 만들고 공기가 드나드는 구멍을 뚫은 뒤, 수채로 그린 이미지를 지지체에 스며들게 하고 그림과 지지체를 함께 파내며 쇠구슬과 석고 등을 심어 넣는다.\n완성된 회화는 벽에 걸리기도, 기둥이 되거나 홀로 직립하기도 하며 회화와 조각의 경계를 넘나들지만, 그 실험은 결국 다시 회화로 수렴한다. 작가는 회화를 시간을 겪고 흔적을 받아들이며 살아가는 존재로 다루며, 이미지와 물질, 환영과 물리 사이에서 회화가 어떤 세계를 이루는지 탐구한다.",
+   "portrait": {
+    "src": "img/jonghwan-lee-portrait.jpg",
+    "w": 900,
+    "h": 900
+   },
+   "cv": [
+    {
+     "heading": "학력",
+     "lines": [
+      "2024  한국예술종합학교 미술원 전문사, 서울",
+      "2021  서울대학교 동양화과 학사, 서울"
+     ]
+    },
+    {
+     "heading": "개인전",
+     "lines": [
+      "2025  《Loggia》, Hall 1, 서울",
+      "2023  《Hypercube》, CYLINDER TWO, 서울",
+      "2023  《Cabinet》, Sahng-up gallery, 서울"
+     ]
+    },
+    {
+     "heading": "단체전",
+     "lines": [
+      "2026  《Expanding Horizons》, 주홍콩한국문화원, 홍콩",
+      "2026  《grid 5》, biscuit gallery, 도쿄, 일본",
+      "2025  《Surgical Room》, CYLINDER TWO, 서울",
+      "2024  《CYLINDER x South Parade》, South Parade, 런던, 영국",
+      "2023  《The Good Neighbor》, Space 3, 서울",
+      "2022  《Waiting Room》, Suchi, 서울",
+      "2022  《Perigee Winter Show 2022》, 페리지갤러리, 서울",
+      "2022  《The Wild Bunch》, 디스위켄드룸, 서울",
+      "2022  《Fonds》, Osisun, 서울",
+      "2022  《Room of Convexity and Concavity》, LaLaLab, 서울",
+      "2021  《TORQUE 1 / GEAR SHIFT》, CYLINDER ONE, 서울"
+     ]
+    }
+   ],
+   "works": [
+    "jonghwan-lee-1",
+    "jonghwan-lee-2",
+    "jonghwan-lee-3",
+    "jonghwan-lee-4",
+    "jonghwan-lee-5",
+    "jonghwan-lee-6"
+   ]
+  },
+  {
+   "slug": "seounghee-lee",
+   "name": "이승희",
+   "nameEn": "Seounghee Lee",
+   "born": "1994",
+   "instagram": "end_of__summer",
+   "youtube": "",
+   "intro": "이승희는 인간과 동물의 상호적 얽힘에서 파생되는 다양한 사건과 조건을 탐구한다. 반려견과의 유대에서 출발한 작업은 회화, 조각, 설치를 넘나들며, 동물의 신체와 일상의 사물, 디지털 이미지, 신화와 역사에서 가져온 모티프를 결합해 비선형적 장면을 구성한다.\n그 장면 안에서 사적인 경험과 사회적 구조, 현실과 상상이 뒤얽힌다. 작가는 사랑과 의존, 통제와 희생, 유머와 슬픔이 함께 존재하는 관계의 복합성과 다종적 연대를 모색한다.",
+   "portrait": {
+    "src": "img/seounghee-lee-portrait.jpg",
+    "w": 600,
+    "h": 730
+   },
+   "cv": [
+    {
+     "heading": "학력",
+     "lines": [
+      "2021  홍익대학교 일반대학원 동양화과 석사, 서울",
+      "2018  런던예술대학교 첼시 칼리지 오브 아츠 학사, 런던, 영국"
+     ]
+    },
+    {
+     "heading": "개인전",
+     "lines": [
+      "2026  《Poor Myth》, 스윕 서울, 서울",
+      "2025  《Pieces of》, 상히읗, 서울",
+      "2023  《End of Summer》, 디스위켄드룸, 서울",
+      "2021  《신과 개의 마음》, 문래예술공장, 서울",
+      "2020  《Blue Eyes》, 온수공간, 서울"
+     ]
+    },
+    {
+     "heading": "단체전",
+     "lines": [
+      "2026  《산책-하기》, 컷더케이크, 서울",
+      "2026  《Land ho!》, Sweep, 서울",
+      "2025  《Velvet Hammers》, 핌, 서울",
+      "2025  《사이 시공 생태계》, 팀서화, 서울",
+      "2024  《모자만 아는 일》, CALM & PUNK GALLERY, 도쿄, 일본",
+      "2024  《Smoking Gun》, OUT HOUSE, 서울",
+      "2023  《Sorry, Frankenstein》, 전북도립미술관, 완주",
+      "2023  《K90-99 Transcultural Fusion》, LUPO Gallery, 밀라노, 이탈리아",
+      "2023  《Contemporary issue – Hello! pet, Our family》, 큐브미술관, 성남",
+      "2023  《Unseen》, 대전창작센터, 대전",
+      "2022  《This Title Is Not Available In Your Region》, GASP, 뉴욕, 미국"
+     ]
+    },
+    {
+     "heading": "수상 및 지원",
+     "lines": [
+      "2021  BENXT 시각예술, 서울문화재단, 서울",
+      "2021  고양아티스트 365, 고양문화재단, 고양"
+     ]
+    },
+    {
+     "heading": "소장",
+     "lines": [
+      "X Museum, 베이징, 중국"
+     ]
+    }
+   ],
+   "works": [
+    "seounghee-lee-1",
+    "seounghee-lee-2",
+    "seounghee-lee-3",
+    "seounghee-lee-4",
+    "seounghee-lee-5",
+    "seounghee-lee-6",
+    "seounghee-lee-7"
+   ]
+  },
+  {
+   "slug": "haerri-kim",
+   "name": "김혜리",
+   "nameEn": "Haerri Kim",
+   "born": "1996",
+   "instagram": "sleep_under2",
+   "youtube": "https://www.youtube.com/shorts/EWwdmBRcXUg?feature=share",
+   "intro": "김혜리는 서울과 런던을 기반으로 회화, 판화, 영상을 넘나들며 작업하는 작가이다. 홍익대학교에서 회화와 판화를 전공하고, 런던 예술대학교(UAL) 캠버웰 칼리지 오브 아츠에서 판화 석사 과정을 마쳤다. 작가는 물질과 비물질 매체의 경계를 유연하게 오가며 인간 관계와 삶의 유한성, 그리고 그 안에서 생겨나는 양가적 감정을 탐구한다. 판화의 물리적 원리를 회화·영상·설치로 확장하며, 서로 다른 표면이 만나 하나의 이미지를 이루는 과정을 관계에 대한 은유로 삼는다.\n작가는 여러 시대와 문화의 이미지를 차용해 혼성적인 시각 언어를 구축하고, 알레고리를 통해 모순된 욕망과 감정을 시각화한다. 겹겹이 쌓인 문화사 속에서 ‘진정한 한국성’을 집요하게 좇는 태도를 비롯한 개인적·사회적 서사가 작업의 동력이 된다. 최근에는 동시대 한국 사회의 중첩된 가치들이 여성성의 정체성을 어떻게 분화시키고 복잡하게 만드는지에 주목한다. 동서양의 신화적 모티프와 여성 도상을 해체하고 재구성하며, 같은 대상이 사회적 맥락에 따라 다르게 해석되는 틈을 포착하고자 한다.",
+   "portrait": {
+    "src": "img/haerri-kim-portrait.jpg",
+    "w": 572,
+    "h": 720
+   },
+   "cv": [
+    {
+     "heading": "학력",
+     "lines": [
+      "2023  런던 예술대학교(UAL) 캠버웰 칼리지 오브 아츠 판화 석사, 런던, 영국",
+      "2020  홍익대학교 미술대학 회화과 학사, 서울",
+      "2020  홍익대학교 미술대학 판화과 학사, 서울"
+     ]
+    },
+    {
+     "heading": "개인전",
+     "lines": [
+      "2025  《Dual Citizenship》, 유영공간, 서울",
+      "2024  《Trade-off》, 갤러리 TYA, 서울",
+      "2024  《How Did We Get Here?》, RE:PLAT, 서울",
+      "2022  《The Less I Know the Better》, Paso Gallery, 서울",
+      "2022  《Fleeting Glimpse of Heaven on Earth》, L.A.D 복합문화공간, 서울",
+      "2020  《Fake Film : 가짜 영화》, WWW SPACE gallery, 서울 (2인전)"
+     ]
+    },
+    {
+     "heading": "단체전",
+     "lines": [
+      "2026  《하이퍼 에코》, 탈영역우정국, 서울",
+      "2025  《8 Chapters》, 에브리아트, 서울",
+      "2025  《Visual Journey》, 에브리아트, 서울",
+      "2025  《There Is a Light That Never Goes Out》, 그블루 갤러리, 서울 (2인전)",
+      "2024  《Perspectives de la contemporaneitat》, Handbag Gallery, Palau Martorell, 바르셀로나, 스페인",
+      "2024  《Playground》, Handbag Gallery, 런던, 영국",
+      "2024  《2024 AXIS》, 021 갤러리, 대구",
+      "2024  《PRPT: Vault Service》, 오아에이전시, 서울",
+      "2024  《씻고, 마시고, 기도하라》, 아라리오 스페이스 탑동, 제주",
+      "2024  《Fetish》, 2xMUSE, 베르첼리, 이탈리아",
+      "2023  《Obscura - Shadows and Whispers》, Crypt Gallery, 런던, 영국",
+      "2023  《Art On Loop Milan》, The Holy Art, 밀라노, 이탈리아",
+      "2023  《Through the Looking Glass》, Mall Galleries, 런던, 영국",
+      "2023  《Surging Silence》, HYPHA studios, 런던, 영국"
+     ]
+    },
+    {
+     "heading": "아트페어",
+     "lines": [
+      "2025  더 프리뷰 아트페어, 서울",
+      "2022  The Void - Art Show, Bvoid, 서울",
+      "2021  100 between 0 아트페어, 100_0 갤러리, 서울",
+      "2019  캠퍼스 아트페어, 홍익대학교 갤러리, 서울"
+     ]
+    }
+   ],
+   "works": [
+    "haerri-kim-1",
+    "haerri-kim-2",
+    "haerri-kim-3",
+    "haerri-kim-4",
+    "haerri-kim-5",
+    "haerri-kim-6",
+    "haerri-kim-7",
+    "haerri-kim-8"
+   ]
+  },
+  {
+   "slug": "seohyun-kim",
+   "name": "김서현",
+   "nameEn": "Seohyun Kim",
+   "born": "1999",
+   "instagram": "kvwsxi",
+   "youtube": "https://www.youtube.com/shorts/4Jl57qO19Vs?si=x-6UCyL9stcImpkc",
+   "intro": "김서현은 이미지를 매만지는 행위를 통해 주변 세계와 관계 맺는다. 어린 시절의 낙서와 물질의 흔적, 망막에 맺힌 색과 타인의 언어 등 과거의 기록과 아직 언어로 규정되지 않은 현재의 경험을 수집하고, 이를 서로 다른 시간과 공간 속에 겹치거나 다른 매체로 옮겨 다룬다.\n거칠게 주름진 캔버스 위에 안료와 왁스, 천연 레진 등을 겹겹이 쌓고 유화로 마무리한 화면에는 희미한 빛과 형상이 층층이 스며든다. 하얀 동물과 인물이 머무는 푸른 화면은 보이지 않는 세계의 잔상처럼 현실과 꿈의 경계에 머문다.",
+   "portrait": {
+    "src": "img/seohyun-kim-portrait.jpg",
+    "w": 587,
+    "h": 647
+   },
+   "cv": [
+    {
+     "heading": "학력",
+     "lines": [
+      "2025  서울과학기술대학교 조형예술학과 학사"
+     ]
+    },
+    {
+     "heading": "개인전",
+     "lines": [
+      "2025  《MESSENGERS》, CYLINDER 1, 서울"
+     ]
+    },
+    {
+     "heading": "단체전",
+     "lines": [
+      "2026  《더프리뷰 서울X리아트 어워즈 with 하나문화재단 선정작가전》, 신한갤러리, 서울",
+      "2026  《지붕 아래 다락》, HALL1, 서울",
+      "2026  《2026 곡우부터 소설까지 : The Raw》, 사부작 레지던시 활동 결과보고전",
+      "2026  《Cache》, Gallery Playlist, 샌프란시스코, 미국",
+      "2026  《Polyphony》, 갤러리인, 서울",
+      "2026  《Ptych Ptych Ptych》, CDA Gallery, 서울",
+      "2026  《TORQUE》, Frieze Seoul, CYLINDER 참여, 서울",
+      "2026  Felix LA, Gallery Playlist 참여, 로스앤젤레스, 미국",
+      "2026  The Preview Seongsu, 카다로그(Cadalogs), 서울",
+      "2025  《BITE the PIECE》, 카다로그(Cadalogs), 서울",
+      "2025  《FUGUE》, 레이프로젝트(Rayprojects), 서울",
+      "2025  《The Other Worldly》, 라니서울(Raneeseoul), 서울",
+      "2025  《Calendar》, 상히읗(Sangheeut), 서울",
+      "2025  《명승호텔: The Grand Reopening》, Team Seo Hwa, 제주",
+      "2025  《Supper Club》, CYLINDER × H Queen's, 홍콩",
+      "2024  《TORQUE 4 / MANETTINO DIAL》, CYLINDER 1, 서울",
+      "2024  《The Möbius Trip》, Cadalogs 참여, The Preview Seongsu, 서울",
+      "2024  《Eating Materials》, 크사나(Ksana), 부산"
+     ]
+    },
+    {
+     "heading": "레지던시",
+     "lines": [
+      "2026  사부작 레지던시(Sabujak Residency), Team Seo Hwa 주관, 서울"
+     ]
+    },
+    {
+     "heading": "도록 및 출판물",
+     "lines": [
+      "2026  《Attic Under the Roof》, A-Docs, 서울"
+     ]
+    }
+   ],
+   "works": [
+    "seohyun-kim-1",
+    "seohyun-kim-2",
+    "seohyun-kim-3",
+    "seohyun-kim-4",
+    "seohyun-kim-5",
+    "seohyun-kim-6"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "yujin-ju-1",
+   "artist": "yujin-ju",
+   "title": "My soul too sings the songs of the beloved",
+   "year": "2023",
+   "medium": "Oil, pastel on linen",
+   "dimensions": "112.2 x 257.2 cm (diptych)",
+   "note": "L: 112 x 145.5 cm, R: 112 x 112 cm",
+   "price": "22,000,000",
+   "priceValue": 22000000,
+   "image": {
+    "src": "img/yujin-ju-1.jpg",
+    "w": 2000,
+    "h": 876,
+    "thumb": "img/yujin-ju-1_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "yujin-ju-2",
+   "artist": "yujin-ju",
+   "title": "움직임들이 빛난다",
+   "year": "2026",
+   "medium": "Oil and soft pastel on linen",
+   "dimensions": "60.6 x 72.7 cm",
+   "note": "",
+   "price": "3,200,000",
+   "priceValue": 3200000,
+   "image": {
+    "src": "img/yujin-ju-2.jpg",
+    "w": 2000,
+    "h": 1666,
+    "thumb": "img/yujin-ju-2_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "yujin-ju-3",
+   "artist": "yujin-ju",
+   "title": "A tender promise (Yellow 3)",
+   "year": "2026",
+   "medium": "Oil and soft pastel on linen",
+   "dimensions": "80.3 x 100 cm",
+   "note": "",
+   "price": "6,400,000",
+   "priceValue": 6400000,
+   "image": {
+    "src": "img/yujin-ju-3.jpg",
+    "w": 2000,
+    "h": 1604,
+    "thumb": "img/yujin-ju-3_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "yujin-ju-4",
+   "artist": "yujin-ju",
+   "title": "내가 새가 되는 꿈 3",
+   "year": "2026",
+   "medium": "Oil and soft pastel on linen",
+   "dimensions": "80.5 x 100 cm",
+   "note": "",
+   "price": "6,400,000",
+   "priceValue": 6400000,
+   "image": {
+    "src": "img/yujin-ju-4.jpg",
+    "w": 2000,
+    "h": 1599,
+    "thumb": "img/yujin-ju-4_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "yujin-ju-5",
+   "artist": "yujin-ju",
+   "title": "The world was all before them (그들 앞에 온 세계가 있었다)",
+   "year": "2026",
+   "medium": "Oil and soft pastel on linen",
+   "dimensions": "112 x 145.5 cm",
+   "note": "",
+   "price": "11,000,000",
+   "priceValue": 11000000,
+   "image": {
+    "src": "img/yujin-ju-5.jpg",
+    "w": 2000,
+    "h": 1542,
+    "thumb": "img/yujin-ju-5_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "yujin-ju-6",
+   "artist": "yujin-ju",
+   "title": "The day you think the world has ended",
+   "year": "2025",
+   "medium": "Oil and soft pastel on linen",
+   "dimensions": "145.5 x 112.1 cm",
+   "note": "",
+   "price": "11,000,000",
+   "priceValue": 11000000,
+   "image": {
+    "src": "img/yujin-ju-6.jpg",
+    "w": 1540,
+    "h": 2000,
+    "thumb": "img/yujin-ju-6_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "jonghwan-lee-1",
+   "artist": "jonghwan-lee",
+   "title": "Thawing in the Open Field",
+   "year": "2026",
+   "medium": "Engraving and watercolor on panel, iron ball, mushroom, surgical needle and thread, pendulum weight",
+   "dimensions": "220 x 29 x 29 cm",
+   "note": "",
+   "price": "10,000,000",
+   "priceValue": 10000000,
+   "image": {
+    "src": "img/jonghwan-lee-1.jpg",
+    "w": 1156,
+    "h": 1675,
+    "thumb": "img/jonghwan-lee-1_t.jpg"
+   },
+   "extras": [
+    {
+     "src": "img/jonghwan-lee-1-d1.jpg",
+     "w": 1486,
+     "h": 990,
+     "thumb": "img/jonghwan-lee-1-d1_t.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jonghwan-lee-2",
+   "artist": "jonghwan-lee",
+   "title": "What the Freeze Finally Thawed",
+   "year": "2026",
+   "medium": "Engraving and watercolor on panel, iron ball, mushroom, surgical needle and thread, pendulum weight",
+   "dimensions": "188 x 42 x 42 cm",
+   "note": "",
+   "price": "10,000,000",
+   "priceValue": 10000000,
+   "image": {
+    "src": "img/jonghwan-lee-2.jpg",
+    "w": 1179,
+    "h": 1659,
+    "thumb": "img/jonghwan-lee-2_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "jonghwan-lee-3",
+   "artist": "jonghwan-lee",
+   "title": "Silent Observer",
+   "year": "2025",
+   "medium": "Engraving and watercolor on panel, iron ball",
+   "dimensions": "175 x 62.5 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/jonghwan-lee-3.jpg",
+    "w": 917,
+    "h": 1375,
+    "thumb": "img/jonghwan-lee-3_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "jonghwan-lee-4",
+   "artist": "jonghwan-lee",
+   "title": "Threshold Guard",
+   "year": "2025",
+   "medium": "Engraving and watercolor on panel, iron ball",
+   "dimensions": "165 x 71 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/jonghwan-lee-4.jpg",
+    "w": 1512,
+    "h": 1725,
+    "thumb": "img/jonghwan-lee-4_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "jonghwan-lee-5",
+   "artist": "jonghwan-lee",
+   "title": "Moss Holding a Warmth Without a Root",
+   "year": "2026",
+   "medium": "Engraving and watercolor on panel, iron ball",
+   "dimensions": "134 x 84 cm",
+   "note": "",
+   "price": "7,000,000",
+   "priceValue": 7000000,
+   "image": {
+    "src": "img/jonghwan-lee-5.jpg",
+    "w": 1286,
+    "h": 2000,
+    "thumb": "img/jonghwan-lee-5_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "jonghwan-lee-6",
+   "artist": "jonghwan-lee",
+   "title": "A Tip Turning, Almost Unnoticed",
+   "year": "2026",
+   "medium": "Engraving and watercolor on panel, iron ball",
+   "dimensions": "52 x 37 cm",
+   "note": "",
+   "price": "4,000,000",
+   "priceValue": 4000000,
+   "image": {
+    "src": "img/jonghwan-lee-6.jpg",
+    "w": 1448,
+    "h": 2000,
+    "thumb": "img/jonghwan-lee-6_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-1",
+   "artist": "seounghee-lee",
+   "title": "Liae’s Desk",
+   "year": "2025",
+   "medium": "Oil and acrylic on canvas",
+   "dimensions": "73 x 60 cm",
+   "note": "",
+   "price": "2,300,000",
+   "priceValue": 2300000,
+   "image": {
+    "src": "img/seounghee-lee-1.jpg",
+    "w": 1667,
+    "h": 2000,
+    "thumb": "img/seounghee-lee-1_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-2",
+   "artist": "seounghee-lee",
+   "title": "The Magician (Tarot Card Series)",
+   "year": "2025",
+   "medium": "Oil and acrylic on canvas",
+   "dimensions": "73 x 60 cm",
+   "note": "",
+   "price": "2,300,000",
+   "priceValue": 2300000,
+   "image": {
+    "src": "img/seounghee-lee-2.jpg",
+    "w": 1666,
+    "h": 2000,
+    "thumb": "img/seounghee-lee-2_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-3",
+   "artist": "seounghee-lee",
+   "title": "Midnight Train (P.S I Love You)",
+   "year": "2024",
+   "medium": "Acrylic and epoxy putty on canvas",
+   "dimensions": "120 x 90 cm",
+   "note": "",
+   "price": "5,000,000",
+   "priceValue": 5000000,
+   "image": {
+    "src": "img/seounghee-lee-3.jpg",
+    "w": 1479,
+    "h": 2000,
+    "thumb": "img/seounghee-lee-3_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-4",
+   "artist": "seounghee-lee",
+   "title": "Messenger",
+   "year": "2026",
+   "medium": "Cast bronze, silver nitrate patina, wax finish",
+   "dimensions": "20 x 9 x 10 cm",
+   "note": "",
+   "price": "3,000,000",
+   "priceValue": 3000000,
+   "image": {
+    "src": "img/seounghee-lee-4.jpg",
+    "w": 2000,
+    "h": 1429,
+    "thumb": "img/seounghee-lee-4_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-5",
+   "artist": "seounghee-lee",
+   "title": "Doggie coin series (small)(Blue)",
+   "year": "2026",
+   "medium": "Cast bronze, blue patina, wax finish",
+   "dimensions": "14 x 10 x 10 cm",
+   "note": "",
+   "price": "1,300,000",
+   "priceValue": 1300000,
+   "image": {
+    "src": "img/seounghee-lee-5.jpg",
+    "w": 2000,
+    "h": 1429,
+    "thumb": "img/seounghee-lee-5_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-6",
+   "artist": "seounghee-lee",
+   "title": "Batty Angel (Brass.ver)",
+   "year": "2025",
+   "medium": "Brass powder with resin and wax",
+   "dimensions": "10 x 12(h) cm",
+   "note": "",
+   "price": "500,000",
+   "priceValue": 500000,
+   "image": {
+    "src": "img/seounghee-lee-6.jpg",
+    "w": 1080,
+    "h": 1350,
+    "thumb": "img/seounghee-lee-6_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seounghee-lee-7",
+   "artist": "seounghee-lee",
+   "title": "Doggie Coin 1 (도기 코인)",
+   "year": "2025",
+   "medium": "Patinated bronze with wax finish",
+   "dimensions": "30 x 3 x 30(h) cm",
+   "note": "Edition 1/2",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/seounghee-lee-7.jpg",
+    "w": 2000,
+    "h": 2000,
+    "thumb": "img/seounghee-lee-7_t.jpg"
+   },
+   "extras": [
+    {
+     "src": "img/seounghee-lee-7-d1.jpg",
+     "w": 2000,
+     "h": 2000,
+     "thumb": "img/seounghee-lee-7-d1_t.jpg"
+    }
+   ]
+  },
+  {
+   "id": "haerri-kim-1",
+   "artist": "haerri-kim",
+   "title": "Perfunctory Loops",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "116.8 x 91 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/haerri-kim-1.jpg",
+    "w": 1167,
+    "h": 1500,
+    "thumb": "img/haerri-kim-1_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-2",
+   "artist": "haerri-kim",
+   "title": "Wenteltrap",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "116.8 x 91 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/haerri-kim-2.jpg",
+    "w": 1004,
+    "h": 1289,
+    "thumb": "img/haerri-kim-2_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-3",
+   "artist": "haerri-kim",
+   "title": "Cassandra",
+   "year": "2026",
+   "medium": "Acrylic and oil on canvas",
+   "dimensions": "60 x 120 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/haerri-kim-3.jpg",
+    "w": 1824,
+    "h": 917,
+    "thumb": "img/haerri-kim-3_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-4",
+   "artist": "haerri-kim",
+   "title": "Annihilation",
+   "year": "2026",
+   "medium": "Acrylic and oil on canvas",
+   "dimensions": "60 x 120 cm",
+   "note": "",
+   "price": "6,000,000",
+   "priceValue": 6000000,
+   "image": {
+    "src": "img/haerri-kim-4.jpg",
+    "w": 1533,
+    "h": 773,
+    "thumb": "img/haerri-kim-4_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-5",
+   "artist": "haerri-kim",
+   "title": "Coven of Witches",
+   "year": "2026",
+   "medium": "Acrylic and oil on canvas",
+   "dimensions": "112.1 x 112.1 cm",
+   "note": "",
+   "price": "10,000,000",
+   "priceValue": 10000000,
+   "image": {
+    "src": "img/haerri-kim-5.jpg",
+    "w": 2000,
+    "h": 2000,
+    "thumb": "img/haerri-kim-5_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-6",
+   "artist": "haerri-kim",
+   "title": "If You're Too Shy",
+   "year": "2026",
+   "medium": "Watercolor on paper, presented in an etched glass frame",
+   "dimensions": "50 x 38.5 cm",
+   "note": "",
+   "price": "2,000,000",
+   "priceValue": 2000000,
+   "image": {
+    "src": "img/haerri-kim-6.jpg",
+    "w": 1510,
+    "h": 2000,
+    "thumb": "img/haerri-kim-6_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-7",
+   "artist": "haerri-kim",
+   "title": "Two Heads Are Better Than One",
+   "year": "2026",
+   "medium": "Watercolor on paper, presented in an etched glass frame",
+   "dimensions": "41 x 60 cm",
+   "note": "",
+   "price": "2,000,000",
+   "priceValue": 2000000,
+   "image": {
+    "src": "img/haerri-kim-7.jpg",
+    "w": 2000,
+    "h": 1383,
+    "thumb": "img/haerri-kim-7_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "haerri-kim-8",
+   "artist": "haerri-kim",
+   "title": "Unmade",
+   "year": "2026",
+   "medium": "Watercolor on paper, presented in an etched glass frame",
+   "dimensions": "52 x 39 cm",
+   "note": "",
+   "price": "2,000,000",
+   "priceValue": 2000000,
+   "image": {
+    "src": "img/haerri-kim-8.jpg",
+    "w": 1534,
+    "h": 2000,
+    "thumb": "img/haerri-kim-8_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-1",
+   "artist": "seohyun-kim",
+   "title": "기둥 아래 드로잉북",
+   "year": "2026",
+   "medium": "printed sher, fragment, mixed media on wood frame",
+   "dimensions": "72.7 x 53 cm",
+   "note": "",
+   "price": "3,500,000",
+   "priceValue": 3500000,
+   "image": {
+    "src": "img/seohyun-kim-1.jpg",
+    "w": 1153,
+    "h": 1739,
+    "thumb": "img/seohyun-kim-1_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-2",
+   "artist": "seohyun-kim",
+   "title": "촛불을 쥐고 밤의 가시덤불을 지나 더 깊이 가보자",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "60.5 x 90.5 cm",
+   "note": "",
+   "price": "3,000,000",
+   "priceValue": 3000000,
+   "image": {
+    "src": "img/seohyun-kim-2.jpg",
+    "w": 2000,
+    "h": 1300,
+    "thumb": "img/seohyun-kim-2_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-3",
+   "artist": "seohyun-kim",
+   "title": "Harp boi (하프 보이)",
+   "year": "2026",
+   "medium": "Oil, wax, damar resin, pigment and mixed media on wood panel",
+   "dimensions": "65.1 x 90.9 cm",
+   "note": "",
+   "price": "3,000,000",
+   "priceValue": 3000000,
+   "image": {
+    "src": "img/seohyun-kim-3.jpg",
+    "w": 2000,
+    "h": 1288,
+    "thumb": "img/seohyun-kim-3_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-4",
+   "artist": "seohyun-kim",
+   "title": "Winter Sower (윈터소버)",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "53 x 73 cm",
+   "note": "",
+   "price": "2,500,000",
+   "priceValue": 2500000,
+   "image": {
+    "src": "img/seohyun-kim-4.jpg",
+    "w": 1439,
+    "h": 1026,
+    "thumb": "img/seohyun-kim-4_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-5",
+   "artist": "seohyun-kim",
+   "title": "Deep Sleep (깊은 잠)",
+   "year": "2026",
+   "medium": "Oil on canvas",
+   "dimensions": "37.5 x 37.5 cm",
+   "note": "",
+   "price": "1,500,000",
+   "priceValue": 1500000,
+   "image": {
+    "src": "img/seohyun-kim-5.jpg",
+    "w": 2000,
+    "h": 1998,
+    "thumb": "img/seohyun-kim-5_t.jpg"
+   },
+   "extras": []
+  },
+  {
+   "id": "seohyun-kim-6",
+   "artist": "seohyun-kim",
+   "title": "Nap (낮잠)",
+   "year": "2026",
+   "medium": "Oil, wax, damar resin, pigment and mixed media on canvas",
+   "dimensions": "24 x 30 cm",
+   "note": "",
+   "price": "1,200,000",
+   "priceValue": 1200000,
+   "image": {
+    "src": "img/seohyun-kim-6.jpg",
+    "w": 868,
+    "h": 691,
+    "thumb": "img/seohyun-kim-6_t.jpg"
+   },
+   "extras": []
+  }
+ ]
+}
