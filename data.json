@@ -407,15 +407,16 @@
    "medium": "Oil and soft pastel on linen",
    "dimensions": "60.6 x 72.7 cm",
    "note": "",
-   "price": "3,200,000",
-   "priceValue": 3200000,
+   "price": "",
+   "priceValue": null,
    "image": {
     "src": "img/yujin-ju-2.jpg",
     "w": 2000,
     "h": 1666,
     "thumb": "img/yujin-ju-2_t.jpg"
    },
-   "extras": []
+   "extras": [],
+   "sold": true
   },
   {
    "id": "yujin-ju-3",
@@ -943,15 +944,16 @@
    "medium": "Oil on canvas",
    "dimensions": "53 x 73 cm",
    "note": "",
-   "price": "2,500,000",
-   "priceValue": 2500000,
+   "price": "",
+   "priceValue": null,
    "image": {
     "src": "img/seohyun-kim-4.jpg",
     "w": 1439,
     "h": 1026,
     "thumb": "img/seohyun-kim-4_t.jpg"
    },
-   "extras": []
+   "extras": [],
+   "sold": true
   },
   {
    "id": "seohyun-kim-5",

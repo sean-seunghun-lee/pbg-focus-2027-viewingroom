@@ -1,6 +1,6 @@
 (async function () {
   const app = document.getElementById('app');
-  const data = await (await fetch('data.json?v=20261216c')).json();
+  const data = await (await fetch('data.json?v=20261217a')).json();
   const X = data.exhibition;
   const artistBy = Object.fromEntries(data.artists.map(a => [a.slug, a]));
   const workBy = Object.fromEntries(data.works.map(w => [w.id, w]));
@@ -29,7 +29,7 @@
       <div class="ph"><img src="${w.image.thumb}" alt="${esc(w.title)}" loading="lazy"></div>
       <div class="meta"><div class="a">${esc(a.name)} ${esc(a.nameEn)}</div>
         <div class="t">${esc(w.title)}, <span style="font-style:normal">${esc(w.year)}</span></div>
-        ${SHOW_PRICES && w.price ? `<div class="p">KRW ${esc(w.price)}</div>` : ''}</div></a>`;
+        ${w.sold ? `<div class="p sold">SOLD</div>` : SHOW_PRICES && w.price ? `<div class="p">KRW ${esc(w.price)}</div>` : ''}</div></a>`;
   }
 
   function worksBlock() {
@@ -116,7 +116,7 @@
           <div class="bl">${bline(a)}</div>
           <h2>${esc(w.title)}</h2>
           <dl>${rows}</dl>
-          ${SHOW_PRICES && w.price ? `<div class="price"><div class="krw">KRW ${esc(w.price)}</div></div>` : ''}
+          ${w.sold ? `<div class="price"><div class="krw sold">SOLD</div></div>` : SHOW_PRICES && w.price ? `<div class="price"><div class="krw">KRW ${esc(w.price)}</div></div>` : ''}
           <div class="actions">
             <a class="btn" href="mailto:${INQUIRY}?subject=${subject}&body=${body}">이메일 문의</a>
             <a class="btn ghost" href="${sms(`[Focus 2027] 작품 문의: ${a.name}, ${w.title} (${w.year})${SHOW_PRICES && w.price ? `, KRW ${w.price}` : ''}`)}">문자(SMS) 문의</a>
