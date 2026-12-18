@@ -1,6 +1,6 @@
 (async function () {
   const app = document.getElementById('app');
-  const data = await (await fetch('data.json?v=20261217a')).json();
+  const data = await (await fetch('data.json?v=20261218a')).json();
   const X = data.exhibition;
   const artistBy = Object.fromEntries(data.artists.map(a => [a.slug, a]));
   const workBy = Object.fromEntries(data.works.map(w => [w.id, w]));

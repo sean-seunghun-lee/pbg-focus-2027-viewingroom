@@ -890,15 +890,16 @@
    "medium": "printed sher, fragment, mixed media on wood frame",
    "dimensions": "72.7 x 53 cm",
    "note": "",
-   "price": "3,500,000",
-   "priceValue": 3500000,
+   "price": "",
+   "priceValue": null,
    "image": {
     "src": "img/seohyun-kim-1.jpg",
     "w": 1153,
     "h": 1739,
     "thumb": "img/seohyun-kim-1_t.jpg"
    },
-   "extras": []
+   "extras": [],
+   "sold": true
   },
   {
    "id": "seohyun-kim-2",
